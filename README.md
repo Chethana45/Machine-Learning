@@ -1,14 +1,14 @@
 # 🧠 Machine Learning – Labs & Personal Learning
 
-### Learning • Practising • Experimenting • Growing 🚀
+### Learn • Practise • Experiment • Implement 🚀
 
 Welcome to my **Machine Learning Repository!** 👋
 
-This repository brings together my **academic laboratory exercises and personal learning journey** in Python, Data Science and Machine Learning.
+This repository is a combination of my academic laboratory exercises and personal learning journey in Python, Data Science and Machine Learning.
 
-It includes programs completed as part of my college coursework, along with additional practice codes, experiments and implementations that I explore independently to strengthen my understanding of different concepts.
+It contains programs developed as part of my college coursework, along with additional practice exercises, implementations and experiments that I explore independently.
 
-From numerical computing and data preprocessing to statistical analysis and visualization, this repository is where I document what I learn, practise what I understand and experiment beyond the classroom.
+From Python fundamentals and numerical computing to data preprocessing, visualization and Machine Learning algorithms, this repository documents my learning, practice and progress.
 
 ---
 
@@ -18,19 +18,24 @@ From numerical computing and data preprocessing to statistical analysis and visu
 Machine-Learning/
 │
 ├── Lab1/
-│   └── Academic Lab Programs
+│   └── Academic Laboratory Programs
 │
 ├── Lab2/
-│   └── Academic Lab Programs
+│   └── Data Preprocessing Programs
 │
-├── Numpy/
-│   └── NumPy Practice & Experiments
-│
-├── Pandas/
-│   └── Pandas Practice & Exercises
+├── MachineLearning/
+│   ├── Linear Regression
+│   ├── K-Nearest Neighbours
+│   └── K-Means Clustering
 │
 ├── Matplotlib/
-│   └── Data Visualization Practice
+│   └── Visualization Practice & Exercises
+│
+├── Numpy/
+│   └── Numerical Computing Practice
+│
+├── Pandas/
+│   └── Data Manipulation & Exercises
 │
 ├── Seaborn/
 │   └── Statistical Visualization Practice
@@ -57,7 +62,7 @@ Machine-Learning/
 - Boolean masking
 - Structured arrays
 
-**Programs:** 14
+**Programs: 14**
 
 ### 02. Lab 2 – Data Preprocessing
 
@@ -74,9 +79,25 @@ Machine-Learning/
 - Min-Max normalization
 - Z-score standardization
 
-**Programs:** 17
+**Programs: 17**
 
-### 03. NumPy – Numerical Computing
+### 03. Machine Learning – Algorithms & Implementation
+
+**Personal Learning & Practice**
+
+- Introduction to Machine Learning
+- Supervised and Unsupervised Learning
+- Linear Regression
+- K-Nearest Neighbours (KNN)
+- K-Means Clustering
+- Training and testing datasets
+- Model prediction and evaluation
+- Classification accuracy
+- Confusion matrix
+- Elbow Method
+- Cluster visualization
+
+### 04. NumPy – Numerical Computing
 
 **Personal Learning & Practice**
 
@@ -89,7 +110,7 @@ Machine-Learning/
 - Random number generation
 - Matrix operations
 
-### 04. Pandas – Data Manipulation
+### 05. Pandas – Data Manipulation
 
 **Personal Learning & Practice**
 
@@ -104,7 +125,7 @@ Machine-Learning/
 - Built-in data visualization
 - Practical dataset exercises
 
-### 05. Matplotlib – Data Visualization
+### 06. Matplotlib – Data Visualization
 
 **Personal Learning & Practice**
 
@@ -120,7 +141,7 @@ Machine-Learning/
 - 3D visualizations
 - Advanced plotting techniques
 
-### 06. Seaborn – Statistical Visualization
+### 07. Seaborn – Statistical Visualization
 
 **Personal Learning & Practice**
 
@@ -146,7 +167,8 @@ Machine-Learning/
 | Pandas | Data manipulation and analysis |
 | Matplotlib | Data visualization |
 | Seaborn | Statistical visualization |
-| SciPy | Scientific and statistical computing |
+| SciPy | Scientific computing |
+| Scikit-learn | Machine Learning algorithms |
 
 ---
 
@@ -157,7 +179,7 @@ Make sure Python is installed on your system.
 Install the required libraries:
 
 ```bash
-pip install numpy pandas matplotlib seaborn scipy
+pip install numpy pandas matplotlib seaborn scipy scikit-learn
 ```
 
 ---
@@ -176,10 +198,12 @@ git clone https://github.com/Chethana45/Machine-Learning.git
 cd Machine-Learning
 ```
 
-**3. Open the required folder**
+**3. Open the folder you want to explore**
+
+For example:
 
 ```bash
-cd Pandas
+cd MachineLearning
 ```
 
 **4. Run a Python program**
@@ -190,24 +214,27 @@ python filename.py
 
 ---
 
-## 🎯 Why This Repository?
+## 🎯 Repository Goals
 
-- Maintain a record of academic laboratory work.
-- Strengthen programming and analytical skills through personal practice.
-- Explore Python libraries used in Data Science and Machine Learning.
-- Understand concepts through hands-on implementation.
-- Experiment with additional techniques beyond the syllabus.
-- Track continuous learning and improvement.
+- Maintain a record of academic laboratory experiments.
+- Strengthen Python programming and analytical skills.
+- Understand fundamental Data Science concepts.
+- Practise data preprocessing and visualization techniques.
+- Implement Machine Learning algorithms from scratch or using Python libraries.
+- Explore concepts beyond the academic syllabus.
+- Continuously improve through practical implementation.
 
 ---
 
 ## 📈 Learning in Progress...
 
-This repository is a growing collection of my academic work and independent experiments.
+This repository is an evolving collection of my academic work and independent experiments.
 
-Not everything here comes from a classroom. Some programs are part of my coursework, while others are results of curiosity, practice and exploring concepts on my own.
+Some programs are part of my college laboratory coursework, while others are built through personal practice, curiosity and exploration.
 
-**Learning doesn't stop at the syllabus.**
+I'm continuously adding new programs, learning new concepts and expanding my understanding of Machine Learning and Data Science.
+
+**Beyond the syllabus. Beyond the basics. Always learning.**
 
 ---
 
@@ -223,4 +250,4 @@ GitHub: [@Chethana45](https://github.com/Chethana45)
 
 ⭐ If you find this repository useful, consider giving it a star!
 
-**Thanks for stopping by. Keep learning, keep building! 🚀**
+**Thanks for visiting. Keep learning, keep experimenting! 🚀**
